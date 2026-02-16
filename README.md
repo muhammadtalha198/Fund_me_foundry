@@ -63,4 +63,12 @@ $ cast <subcommand>
 $ forge --help
 $ anvil --help
 $ cast --help
+
+
+# start a project 
+forge init
+
+
+//forge install smartcontractkit/chainlink-brownie-contracts@0.6.1 
+
 ```
