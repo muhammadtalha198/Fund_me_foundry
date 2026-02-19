@@ -71,4 +71,15 @@ forge init
 
 //forge install smartcontractkit/chainlink-brownie-contracts@0.6.1 
 
+forge script script/DeployFundMe.s.sol
+
+forge test --match-test testVersion -vvv --fork-url $SEPOLIA_RPC_URL
+forge test --fork-url $SEPOLIA_RPC_URL
+forge coverage testVersion --fork-url $SEPOLIA_RPC_URL
+
+
+
+source .env
+
+
 ```
